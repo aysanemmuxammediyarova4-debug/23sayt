@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Yangi taom qo'shish</h2>
+<form method="POST">
+    <input type="text" name="name" placeholder="Taom nomi" required><br><br>
+    
+    <select name="category" required>
+        <option value="">Toifani tanlang</option>
+        <option value="Milliy">Milliy</option>
+        <option value="Fast-Food">Fast-Food</option>
+        <option value="Ichimliklar">Ichimliklar</option>
+        <option value="Desert">Desert</option>
+    </select><br><br>
+
+    <input type="number" step="500" name="price" placeholder="Narxi (so'm)" required><br><br>
+    <input type="number" name="prep_time" placeholder="Tayyorlanish vaqti (daqiqa)" required><br><br>
+    <input type="url" name="image_url" placeholder="Rasm URL-manzili" required><br><br>
+    <textarea name="description" placeholder="Taom va tarkibi haqida qisqacha ma'lumot" required></textarea><br><br>
+    
+    <button type="submit" class="btn">Taomni saqlash</button>
+</form>
+{% endblock %}

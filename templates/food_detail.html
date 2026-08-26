@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ food.name }}</h2>
+<div class="detail-container">
+    <img src="{{ food.image_url }}" width="300">
+    <p><strong>Toifasi:</strong> {{ food.category }}</p>
+    <p><strong>Tayyorlanish vaqti:</strong> {{ food.prep_time }} daqiqa</p>
+    <p><strong>Narxi:</strong> {{ food.price }} so'm</p>
+    <p><strong>Tarkibi / Tavsifi:</strong> {{ food.description }}</p>
+
+    <hr>
+    <h3>Yetkazib berishga buyurtma</h3>
+    <form method="POST">
+        <input type="text" name="customer_name" placeholder="Ismingiz" required><br><br>
+        <input type="text" name="phone" placeholder="Telefon raqamingiz" required><br><br>
+        <input type="text" name="address" placeholder="Yetkazib berish manzili" required><br><br>
+        <label>Porsiya / Soni:</label><br>
+        <input type="number" name="quantity" value="1" min="1" required><br><br>
+        <button type="submit" class="btn">Buyurtmani tasdiqlash</button>
+    </form>
+</div>
+{% endblock %}
